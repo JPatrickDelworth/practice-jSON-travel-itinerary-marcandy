@@ -16,6 +16,16 @@
             "activities": [
                 { "title": "Snorkeling at the reef", "time": "10:00 AM" },
                 { "title": "Beach dinner", "time": "7:00 PM" }
+            ],
+            "transportation": [
+                {
+                    "mode": "flight",
+                    "cost": 1800
+                },
+                {
+                    "mode": "boat",
+                    "cost": 4.50
+                }
             ]
         },
         {
@@ -25,6 +35,35 @@
             "activities": [
                 { "title": "Louvre Museum tour", "time": "9:30 AM" },
                 { "title": "Eiffel Tower visit", "time": "2:00 PM" }
+            ],
+            "transportation": [
+                {
+                    "mode": "flight",
+                    "cost": 2400
+                },
+                {
+                    "mode": "train",
+                    "cost": 840
+                }
+            ]
+        },
+        {
+            "location": "Kuala Lumpur",
+            "arrivalDate": "2026-07-11",
+            "departureDate": "2026-07-26",
+            "activities": [
+                { "title": "Petronas Twin Towers Tour", "time": "10:30 AM" },
+                { "title": "Shopping at Pavilion KL", "time": "4:00 PM" }
+            ],
+            "transportation": [
+                {
+                    "mode": "car",
+                    "cost": 375
+                },
+                {
+                    "mode": "train",
+                    "cost": 268
+                }
             ]
         }
     ]
